@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">OutfitMate</string>
+    <string-array name="categories">
+        <item>TOP</item>
+        <item>BOTTOM</item>
+        <item>OUTER</item>
+        <item>SHOES</item>
+    </string-array>
+
+</resources>
